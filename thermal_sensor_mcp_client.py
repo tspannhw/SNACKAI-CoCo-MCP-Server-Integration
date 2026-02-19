@@ -6,7 +6,7 @@ import re
 from typing import Optional, Tuple, Any
 from tabulate import tabulate
 
-SNOWFLAKE_ACCOUNT = "SFSENORTHAMERICA-TSPANN-AWS1"
+SNOWFLAKE_ACCOUNT = "YOURACCOUNT"
 MCP_SERVER_PATH = "api/v2/databases/DEMO/schemas/DEMO/mcp-servers/THERMAL_SENSOR_SEMANTIC_VIEW_MCP"
 
 def get_mcp_endpoint():
