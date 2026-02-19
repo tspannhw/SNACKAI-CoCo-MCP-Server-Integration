@@ -8,7 +8,7 @@ This client provides programmatic access to thermal sensor data via Snowflake's 
 
 ## Prerequisites
 
-- Python 3.8+
+- Python 3.9+
 - Snowflake account with MCP server access
 - Personal Access Token (PAT) with appropriate permissions
 
@@ -35,7 +35,7 @@ Or pass it directly to functions via the `pat_token` parameter.
 | Database | `DEMO` |
 | Schema | `DEMO` |
 | Server Name | `THERMAL_SENSOR_SEMANTIC_VIEW_MCP` |
-| Endpoint | `https://sfsenorthamerica_tspann_aws1.snowflakecomputing.com/api/v2/databases/DEMO/schemas/DEMO/mcp-servers/THERMAL_SENSOR_SEMANTIC_VIEW_MCP` |
+| Endpoint | `https://YOURSNOWFLAKE.snowflakecomputing.com/api/v2/databases/DEMO/schemas/DEMO/mcp-servers/THERMAL_SENSOR_SEMANTIC_VIEW_MCP` |
 
 ### Available Tools
 
@@ -129,4 +129,4 @@ execute_sql("SELECT sensor_id, temperature, timestamp FROM DEMO.DEMO.THERMAL_SEN
 
 ## License
 
-MIT
+APACHE
